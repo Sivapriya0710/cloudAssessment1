@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Company - Job Vacancies</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our IT Company</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="vacancies">
+        <h2>Current Job Vacancies</h2>
+        <div class="job">
+            <h3>Frontend Developer</h3>
+            <p>Location: Remote | Full-time</p>
+            <p>Description: We are looking for a skilled Frontend Developer with experience in React, HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="job">
+            <h3>Backend Developer</h3>
+            <p>Location: New York | Full-time</p>
+            <p>Description: Looking for a Backend Developer with strong skills in Node.js, Express, and MongoDB.</p>
+        </div>
+        <!-- Add more job listings as needed -->
+    </section>
+
+    <section id="apply">
+        <h2>Apply Now</h2>
+        <form action="upload.php" method="post" enctype="multipart/form-data">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="job">Position</label>
+            <select id="job" name="job" required>
+                <option value="frontend_developer">Frontend Developer</option>
+                <option value="backend_developer">Backend Developer</option>
+            </select>
+
+            <label for="resume">Upload Resume</label>
+            <input type="file" id="resume" name="resume" accept=".pdf,.docx,.doc" required>
+
+            <label for="profile_image">Upload Profile Image</label>
+            <input type="file" id="profile_image" name="profile_image" accept="image/*" required>
+
+            <button type="submit">Submit Application</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 IT Company</p>
+    </footer>
+</body>
+</html>
